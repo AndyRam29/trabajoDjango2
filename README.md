@@ -1,4 +1,5 @@
 # Web Personal del Curso de Django
+# Prueba de Andrea
 
 Proyecto revisado y funcionando perfectamente con Python 3.10.2 y Django 4.0.2
 
